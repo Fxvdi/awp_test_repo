@@ -1,0 +1,12 @@
+# Player Detection & Tracking — Abhängigkeiten
+# Installation:  pip install -r requirements.txt
+
+ultralytics        # YOLO26 Detection + BoT-SORT/ByteTrack Tracking
+opencv-python      # Videoverarbeitung, Farbkorrektur, Rendering
+numpy
+pandas             # Tracking-DataFrames, CSV-Export
+
+# Nur für team_classification.py noetig (nicht mein Teil, siehe README):
+scikit-learn       # HDBSCAN / K-Means / StandardScaler
+umap-learn         # optional: verbessert das Clustering der Trikotfarben
+matplotlib         # optional: Cluster-Visualisierung im Test-Notebook

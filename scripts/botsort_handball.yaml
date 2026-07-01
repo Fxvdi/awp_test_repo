@@ -1,0 +1,22 @@
+tracker_type: botsort
+
+# Detection thresholds
+track_high_thresh: 0.35   # default 0.25 — etwas höher, reduziert Rauschen bei Detektionen
+track_low_thresh: 0.1     # default 0.1 — unverändert
+new_track_thresh: 0.35    # default 0.25 — vermeidet Geister-Tracks bei kurzen Fehldetektionen
+
+# Occlusion handling
+track_buffer: 60          # default 30 — hält verlorene Tracks 2s am Leben (bei 30fps), hilft bei Verdeckungen
+
+# Motion matching
+match_thresh: 0.7         # default 0.8 — lockerer für schnelle Richtungswechsel im Handball
+fuse_score: True          # default True — kombiniert Konfidenz mit IoU, stabilisiert schwache Detektionen
+
+# Camera motion compensation (wichtig bei schwenkender Kamera)
+gmc_method: sparseOptFlow # default sparseOptFlow — kompensiert Kameraschwenks
+
+# ReID (Wiedererkennung nach Verdeckung)
+proximity_thresh: 0.4     # default 0.5 — erkennt Tracks früher als "nah genug" für ReID
+appearance_thresh: 0.75   # default 0.8 — etwas lockerer für Wiedererkennung nach Verdeckung
+with_reid: False          # kein externes ReID-Modell nötig
+model: auto

@@ -1,0 +1,12 @@
+train: ../train/images
+val: ../train/images
+
+nc: 3
+names: ['goalkeeper', 'player', 'referee']
+
+roboflow:
+  workspace: kim-kaul
+  project: kim-kaul
+  version: dataset
+  license: Private
+  url: https://app.roboflow.com/kim-kaul/kim-kaul/dataset
